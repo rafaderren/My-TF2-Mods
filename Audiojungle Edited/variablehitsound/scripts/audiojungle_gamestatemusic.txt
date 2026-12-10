@@ -416,6 +416,5 @@
 		"wave"	"ui/mm/lose/mm_match_end_lose_music_casual22.mp3"
 		"wave"	"ui/mm/lose/mm_match_end_lose_music_casual23.mp3"
 		"wave"	"ui/mm/lose/mm_match_end_lose_music_casual24.mp3"
-		"wave"	"ui/mm/lose/mm_match_end_lose_music_casual25.mp3"
 	}
 }
